@@ -1,0 +1,6 @@
+@SmellyDotNetApi_HostAddress = http://localhost:5291
+
+GET {{SmellyDotNetApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

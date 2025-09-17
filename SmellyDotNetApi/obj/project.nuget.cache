@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "DH53WSsuDbk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ram.chand\\OneDrive - Centric Consulting\\D-Drive\\Training\\ARC_GitHubCopilot\\Day5Demo\\SmellyDotNetApi\\SmellyDotNetApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ram.chand\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.9\\microsoft.aspnetcore.openapi.9.0.9.nupkg.sha512",
+    "C:\\Users\\ram.chand\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
