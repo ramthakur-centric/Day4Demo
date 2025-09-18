@@ -30,3 +30,4 @@ C:\Users\ram.chand\OneDrive - Centric Consulting\D-Drive\Training\ARC_GitHubCopi
 C:\Users\ram.chand\OneDrive - Centric Consulting\D-Drive\Training\ARC_GitHubCopilot\Day5Demo\SmellyDotNetApi\obj\Debug\net9.0\SmellyDotNetApi.pdb
 C:\Users\ram.chand\OneDrive - Centric Consulting\D-Drive\Training\ARC_GitHubCopilot\Day5Demo\SmellyDotNetApi\obj\Debug\net9.0\SmellyDotNetApi.genruntimeconfig.cache
 C:\Users\ram.chand\OneDrive - Centric Consulting\D-Drive\Training\ARC_GitHubCopilot\Day5Demo\SmellyDotNetApi\obj\Debug\net9.0\ref\SmellyDotNetApi.dll
+C:\Users\ram.chand\OneDrive - Centric Consulting\D-Drive\Training\ARC_GitHubCopilot\Day5Demo\SmellyDotNetApi\obj\Debug\net9.0\SmellyDotNetApi.sourcelink.json
